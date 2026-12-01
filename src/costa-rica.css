@@ -30,3 +30,40 @@
 .costa-page .costa-footer{border-color:var(--promo-line)}
 @media(max-width:550px){.costa-page .costa-header{align-items:center;padding-block:17px;gap:10px}.costa-page .costa-header>a:last-child{padding:10px 9px;gap:5px;font-size:10px}}
 @media(prefers-reduced-motion:reduce){.costa-page .costa-scene::after{animation:none!important}}
+
+/* Cinematic campaign refresh — isolated to this landing page. */
+.costa-page{--promo-ink:#fff;--promo-muted:#d3d3d3;--promo-accent:#ffae70;--promo-line:#ffffff22;--promo-surface:linear-gradient(145deg,#252525,#171717);--promo-shadow:0 14px 35px #0005;background:radial-gradient(ellipse at 0 0,#452315 0,transparent 38%),#101010;color-scheme:dark}
+.costa-page .costa-header{background:#101010;border-color:#ffffff22}
+.costa-page .primary-button,.costa-page .costa-header>a:last-child{background:#ff6b20;color:#101010;border:1px solid #ff934f;box-shadow:0 8px 28px #ff590033;font-weight:800}
+.costa-page .primary-button:hover{background:#ff9555;color:#101010;border-color:#ffa56c}
+.costa-page :focus-visible{outline:3px solid #ffac76;outline-offset:4px}
+.costa-page .costa-hero h1{text-shadow:none;font-weight:850}
+.costa-page .costa-hero-copy>.costa-highlight{color:#fff}
+.costa-page .costa-photo{background:#171717;border-color:#ffffff26;box-shadow:0 25px 80px #0008}
+.costa-page .costa-photo-label{color:#ffb37e}
+.costa-page .costa-scene{min-height:430px;justify-content:flex-end;padding:30px 14px;background:#16443b}
+.costa-page .costa-scene::after{background:linear-gradient(0deg,#000c,transparent 65%);transform:none;animation:none;z-index:-1}
+.costa-destination{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.costa-page .costa-scene span{letter-spacing:.1em;color:white;text-shadow:0 2px 14px #000}
+.costa-page .costa-scene small{color:#fff;text-shadow:0 2px 8px #000}
+.costa-page .costa-person{background:#202020;color:white}
+.costa-page .costa-person span{color:#ccc}
+.costa-credit{text-align:right;font-size:11px;color:#ccc;margin-top:12px}
+.costa-credit a{color:inherit;text-decoration:underline}
+.costa-page .costa-help{background:radial-gradient(ellipse at 50% 0,#382318,transparent 75%),#151515;border-color:#ffffff18}
+.costa-page .costa-grid article,.costa-page .costa-grid article:first-child{background:var(--promo-surface);border-color:var(--promo-line);box-shadow:var(--promo-shadow)}
+.costa-page .costa-grid article{transition:transform .2s,border-color .2s}
+.costa-page .costa-grid article:hover{transform:translateY(-4px);border-color:#ff8a4c}
+.costa-offer{width:min(1200px,calc(100% - 42px));margin:64px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:32px;background:#1c1c1c;border:1px solid #ffffff22;border-radius:24px;overflow:hidden;align-items:center}
+.costa-offer>img{width:100%;height:100%;min-height:340px;object-fit:cover}
+.costa-offer>div{padding:32px 32px 32px 0}
+.costa-offer h2{font-size:clamp(30px,4vw,48px);line-height:1.1;font-weight:800;margin:0 0 16px}
+.costa-offer p{color:#ddd;line-height:1.7;margin:14px 0}
+.costa-products{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+.costa-products figure{margin:0;background:#292929;border-radius:12px;padding:10px;text-align:center}
+.costa-products img{width:100%;max-height:150px;object-fit:contain;border-radius:8px;background:white}
+.costa-products figcaption{font-size:12px;margin-top:8px}
+#costa-offer-details{margin-top:18px;border-top:1px solid #ffffff22;padding-top:8px}
+@media(max-width:850px){.costa-page .costa-scene{min-height:330px}.costa-offer{grid-template-columns:1fr;gap:0}.costa-offer>img{min-height:0;height:240px}.costa-offer>div{padding:24px}.costa-credit{text-align:left}}
+@media(max-width:550px){.costa-page .costa-hero h1{font-size:clamp(35px,9vw,45px)}.costa-page .costa-scene{min-height:290px}.costa-page .primary-button{max-width:100%;white-space:normal}}
+@media(prefers-reduced-motion:reduce){.costa-page .costa-grid article{transition:none;transform:none}}
