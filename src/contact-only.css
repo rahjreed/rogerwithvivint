@@ -1,0 +1,48 @@
+.contact-site{--orange:#ff791f;--amber:#ffb267;min-height:100vh;background:radial-gradient(ellipse at 80% 18%,#4b2818 0%,transparent 38%),linear-gradient(145deg,#08090b,#13161b 70%,#080a0d);color:#f7f8fa;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;flex-direction:column}
+.contact-site *{box-sizing:border-box}.contact-site a{text-decoration:none}
+.contact-container{max-width:1180px;width:calc(100% - 48px);margin:0 auto}
+.contact-skip{position:absolute;left:16px;top:-100px;z-index:100;background:white;color:black;padding:10px}.contact-skip:focus{top:10px}
+.contact-header{border-bottom:1px solid #ffffff16;background:#080a0bd9}
+.contact-header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.contact-brand{display:flex;align-items:center;gap:16px}.contact-vivint-logo{width:97px;height:28px;color:#fff}.contact-brand-divider{height:32px;width:1px;background:#ffffff30}
+.contact-brand>span:last-child{font-size:12px;letter-spacing:.16em;font-weight:900}.contact-brand small{display:block;color:#afb2b8;font-size:9px;letter-spacing:.14em;margin-top:4px}
+.contact-header-area{font-size:10px;font-weight:850;letter-spacing:.16em;color:#ffa770;display:flex;align-items:center;gap:7px}
+.contact-main{flex:1;padding-block:58px 66px}
+.contact-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:stretch}
+.contact-hero-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:30px 0 36px}
+.contact-eyebrow{font-size:11px;font-weight:900;letter-spacing:.17em;color:#ffb27b;display:flex;align-items:center;gap:10px}
+.contact-status-dot{height:8px;width:8px;border-radius:50%;background:#ff791f;box-shadow:0 0 15px #ff791f}
+.contact-hero h1{font-size:clamp(42px,5.3vw,72px);font-weight:950;letter-spacing:-.055em;line-height:1.06;margin:19px 0 24px;color:#fff}
+.contact-hero h1 span{background:linear-gradient(95deg,#ffb36c,#ff7218);color:transparent;background-clip:text;-webkit-background-clip:text}
+.contact-lead{font-size:clamp(16px,1.8vw,18px);color:#c0c4ca;line-height:1.8;max-width:530px}
+.contact-buttons{display:flex;gap:12px;flex-wrap:wrap;width:100%;margin:30px 0 23px}
+.contact-button{display:inline-flex;gap:13px;align-items:center;justify-content:center;min-height:57px;padding:14px 22px;border-radius:12px;font-size:12px;letter-spacing:.07em;font-weight:900;transition:transform .14s ease,background .14s ease}
+.contact-button:hover{transform:translateY(-2px)}
+.contact-button-primary{background:linear-gradient(120deg,#ff9e44,#f36a13);color:#101012!important;box-shadow:0 12px 27px #ec65192f}
+.contact-button-secondary{background:#22262d;color:#fff!important;border:1px solid #777f8b66}
+.contact-details{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-top:13px}
+.contact-details span{min-width:115px;color:#8d969f;font-size:10px;font-weight:850;letter-spacing:.14em}
+.contact-details a{color:#fff;font-size:17px;font-weight:700;overflow-wrap:anywhere}
+.contact-details a:hover{color:#ffb27b;text-decoration:underline}
+.contact-photo-panel{position:relative;isolation:isolate;display:flex;align-items:flex-end;justify-content:center;min-height:460px;border-radius:26px;overflow:hidden;border:1px solid #ff944a60;background:radial-gradient(circle at 54% 39%,#874322,#21191a 45%,#0e1218 78%);box-shadow:0 24px 75px #0008}
+.contact-photo-glow{position:absolute;inset:5%;z-index:-1;border-radius:50%;background:radial-gradient(circle,#ff863a42,transparent 70%);filter:blur(24px)}
+.contact-photo-panel img{width:100%;height:480px;object-fit:contain;object-position:center bottom;display:block;filter:drop-shadow(0 18px 22px #0008)}
+.contact-photo-caption{position:absolute;bottom:0;left:0;right:0;padding:22px 28px;background:linear-gradient(0deg,#080a0df2,#080a0da0 80%,transparent);display:flex;flex-direction:column;gap:4px}
+.contact-photo-caption strong{font-size:19px;letter-spacing:.13em}.contact-photo-caption span{font-size:12px;color:#ffb07b}
+.contact-support{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;padding:27px 32px;border-radius:20px;border:1px solid #434850;background:linear-gradient(130deg,#20252b,#13171c);margin-top:46px}
+.contact-support-icon{height:56px;width:56px;display:grid;place-items:center;background:#ff801826;color:#ffab69;border-radius:16px;border:1px solid #ff80184d}
+.contact-support-copy>span{font-size:10px;letter-spacing:.16em;font-weight:850;color:#ffaf75}
+.contact-support-copy h2{font-size:clamp(20px,2.2vw,27px);letter-spacing:-.02em;line-height:1.24;font-weight:850;margin:6px 0}
+.contact-support-copy p{font-size:13px;line-height:1.7;color:#aeb6bc;max-width:570px}
+.contact-support-actions{display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.contact-support-number{display:flex;gap:9px;align-items:center;color:#fff;font-size:22px;font-weight:900;white-space:nowrap}
+.contact-support-link{display:flex;gap:6px;align-items:center;color:#ffb27b;font-size:11px;font-weight:850;letter-spacing:.075em;text-align:right}
+.contact-support-link:hover{text-decoration:underline}
+.contact-smallprint{display:flex;align-items:center;justify-content:center;gap:9px;font-size:11px;line-height:1.7;color:#89959e;margin:22px 0 0;text-align:center}
+.contact-smallprint svg{flex-shrink:0}
+.contact-footer{border-top:1px solid #ffffff17;background:#08090b}
+.contact-footer>.contact-container{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-block:23px;font-size:10px;letter-spacing:.14em;color:#959da5;font-weight:750}
+.contact-site :focus-visible{outline:3px solid #ffbe7c;outline-offset:4px}
+@media(max-width:860px){.contact-hero{grid-template-columns:1fr;gap:22px}.contact-hero-copy{padding:0}.contact-main{padding-top:38px}.contact-photo-panel{min-height:360px;max-width:580px;width:100%;margin:0 auto}.contact-photo-panel img{height:390px}.contact-support{grid-template-columns:auto 1fr}.contact-support-actions{grid-column:2;align-items:flex-start}.contact-support-link{text-align:left}}
+@media(max-width:560px){.contact-container{width:calc(100% - 32px)}.contact-header-inner{min-height:68px}.contact-vivint-logo{width:78px}.contact-brand{gap:9px}.contact-brand>span:last-child{font-size:10px}.contact-header-area{display:none}.contact-main{padding-top:30px;padding-bottom:36px}.contact-hero h1{font-size:clamp(40px,10vw,55px)}.contact-lead{font-size:15px}.contact-buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}.contact-button{padding:13px 10px;font-size:11px;gap:7px}.contact-button svg:last-child{display:none}.contact-photo-panel{min-height:330px}.contact-photo-panel img{height:350px}.contact-support{grid-template-columns:1fr;padding:23px;gap:14px;margin-top:30px}.contact-support-actions{grid-column:1}.contact-support-number{font-size:21px}.contact-support-icon{height:46px;width:46px}.contact-footer>.contact-container{justify-content:center;text-align:center}}
+@media(prefers-reduced-motion:reduce){.contact-button{transition:none}.contact-button:hover{transform:none}}
