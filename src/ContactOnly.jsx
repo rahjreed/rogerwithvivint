@@ -1,5 +1,5 @@
 import React, {useEffect} from 'react';
-import {ArrowUpRight, Mail, MessageCircle, Phone, ShieldCheck, Headphones, MapPin} from 'lucide-react';
+import {ArrowUpRight, Mail, MessageCircle, Phone, ShieldCheck, Headphones, MapPin, Star, Users, BookOpen} from 'lucide-react';
 import {IMG_RAHJ_PROFILE, PHONE_NUMBER, VIVINT_CORPORATE_SERVICE, VivintLogo} from './brand.jsx';
 import './contact-only.css';
 
@@ -36,6 +36,14 @@ export default function ContactOnly(){
      <div className="contact-photo-caption"><strong>ROGER REED</strong><span>Vivint Smart Home Expert</span></div>
     </div>
    </div>
+   <section className="contact-customer-tools" aria-labelledby="contact-tools-title">
+    <div className="contact-tools-heading"><span>FOR ROGER'S CUSTOMERS</span><h2 id="contact-tools-title">Stay Connected With Roger</h2><p>Read local reviews, introduce someone you know, or open your customer learning resources.</p></div>
+    <div className="contact-tools-grid">
+     <a className="contact-tool" href="#review"><span className="contact-tool-icon"><Star size={25}/></span><strong>Nextdoor Reviews</strong><p>See real customer recommendations and visit Roger's Nextdoor page.</p><span className="contact-tool-cta">VIEW REVIEWS <ArrowUpRight size={16}/></span></a>
+     <a className="contact-tool" href="#refer"><span className="contact-tool-icon"><Users size={25}/></span><strong>Refer a Friend</strong><p>Make a personal introduction using the existing customer referral tools.</p><span className="contact-tool-cta">OPEN REFERRALS <ArrowUpRight size={16}/></span></a>
+     <a className="contact-tool" href="#marketing"><span className="contact-tool-icon"><BookOpen size={25}/></span><strong>Customer Learning Login</strong><p>Access the customer-only guides for sharing your experience responsibly.</p><span className="contact-tool-cta">CUSTOMER LOGIN <ArrowUpRight size={16}/></span></a>
+    </div>
+   </section>
    <section className="contact-support" aria-labelledby="contact-support-heading">
     <div className="contact-support-icon"><Headphones size={26}/></div>
     <div className="contact-support-copy"><span>OFFICIAL CUSTOMER SUPPORT</span><h2 id="contact-support-heading">Need Help With Your Vivint Account?</h2><p>For billing, account assistance, technical support, or service questions, contact Vivint directly through its official customer service channels.</p></div>
