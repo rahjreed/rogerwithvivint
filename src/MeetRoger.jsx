@@ -1,4 +1,5 @@
 import React from 'react';
+import { SHOW_MARKETING_VIDEOS } from './site-visibility.js';
 import { Maximize2, MessageSquare, Star } from 'lucide-react';
 import { IMG_RAHJ_PROFILE, INSTAGRAM_URL, TIKTOK_URL, SOCIAL_HANDLE, InstagramIcon, TikTokIcon, NEXTDOOR_REVIEWS, triggerTextMsg } from './brand.jsx';
 
@@ -68,7 +69,7 @@ return <>
               </div>
 
               {/* Daycare News Video — temporarily hidden on customer hub */}
-              {showDaycareVideo && <div className="space-y-2 pt-1">
+              {SHOW_MARKETING_VIDEOS && showDaycareVideo && <div className="space-y-2 pt-1">
                 <span className="text-[11px] font-bold uppercase text-slate-500 tracking-wider block">Indiana News Archive Footage</span>
                 <div className="rounded-xl overflow-hidden shadow-lg aspect-video border border-slate-300 bg-black">
                   <iframe loading="lazy"
@@ -96,8 +97,8 @@ return <>
       </section>
 
 
-      {/* --- VIDEO TESTIMONIAL SECTION --- */}
-      <section className="py-20 px-6 bg-[#05080E] border-b border-white/10 relative overflow-hidden">
+      {/* --- VIDEO TESTIMONIAL SECTION (temporarily hidden) --- */}
+      {SHOW_MARKETING_VIDEOS && <section className="py-20 px-6 bg-[#05080E] border-b border-white/10 relative overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-emerald-500/5 rounded-full blur-[120px] pointer-events-none" />
 
         <div className="max-w-4xl mx-auto text-center mb-10 relative z-10">
@@ -182,7 +183,7 @@ return <>
             <span>ASK ROGER ABOUT CLIENT REFERENCES</span>
           </button>
         </div>
-      </section>
+      </section>}
 
       {/* --- BLOCK 4: NEXTDOOR PROOF GALLERY --- */}
       <section className="py-16 px-6 bg-[#05080E] border-b border-white/10">
