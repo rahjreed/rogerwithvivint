@@ -2,7 +2,7 @@ import React from 'react';
 import { Maximize2, MessageSquare, Star } from 'lucide-react';
 import { IMG_RAHJ_PROFILE, INSTAGRAM_URL, TIKTOK_URL, SOCIAL_HANDLE, InstagramIcon, TikTokIcon, NEXTDOOR_REVIEWS, triggerTextMsg } from './brand.jsx';
 
-export default function MeetRoger({ setSelectedReview, onContact = triggerTextMsg }) {
+export default function MeetRoger({ setSelectedReview, onContact = triggerTextMsg, showDaycareVideo = onContact !== triggerTextMsg }) {
 return <>
       {/* --- BLOCK 3: ABOUT ROGER & COMMUNITY BRAVERY --- */}
       <section className="py-20 px-6 bg-slate-50 text-slate-900 border-y border-slate-200">
@@ -67,8 +67,8 @@ return <>
                 </p>
               </div>
 
-              {/* Daycare News Video */}
-              <div className="space-y-2 pt-1">
+              {/* Daycare News Video — temporarily hidden on customer hub */}
+              {showDaycareVideo && <div className="space-y-2 pt-1">
                 <span className="text-[11px] font-bold uppercase text-slate-500 tracking-wider block">Indiana News Archive Footage</span>
                 <div className="rounded-xl overflow-hidden shadow-lg aspect-video border border-slate-300 bg-black">
                   <iframe loading="lazy"
@@ -78,7 +78,7 @@ return <>
                     title="Roger Daycare Heroics News Feature"
                   />
                 </div>
-              </div>
+              </div>}
 
               <div className="pt-2">
                 <button
