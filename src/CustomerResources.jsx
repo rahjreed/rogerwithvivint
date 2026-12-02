@@ -11,7 +11,7 @@ import './customer-resources.css';
 export default function CustomerResources({section}){
  const [expanded,setExpanded]=React.useState(null);
  return <div className="customer-resources">
-  <div className="customer-resources-top"><a href="#home"><ArrowLeft size={17}/> BACK TO ROGER'S CONTACT PAGE</a><nav aria-label="Customer resources"><a href="#review" aria-current={section==='review'?'page':undefined}><Star size={15}/> Nextdoor</a><a href="#refer" aria-current={section==='refer'?'page':undefined}><Users size={15}/> Referrals</a><a href="#marketing" aria-current={section==='marketing'?'page':undefined}><BookOpen size={15}/> Customer login</a></nav></div>
+  <div className="customer-resources-top"><a href="#home"><ArrowLeft size={17}/> BACK TO ROGER'S CONTACT PAGE</a><nav aria-label="Customer resources"><a href="#review" aria-current={section==='review'?'page':undefined}><Star size={15}/> Nextdoor</a><a href="#refer" aria-current={section==='refer'?'page':undefined}><Users size={15}/> Referrals</a><a href="#marketing" aria-current={section==='marketing'?'page':undefined}><BookOpen size={15}/> Free guides</a></nav></div>
   {section==='review'&&<div className="customer-reviews">
    <NextdoorReview/>
    <section className="customer-proof" aria-labelledby="customer-proof-title"><span>REAL LOCAL CUSTOMER FEEDBACK</span><h2 id="customer-proof-title">Nextdoor Recommendations</h2><p>Read what neighbors have shared about their experience with Roger. Select a review to enlarge it, or visit the public Nextdoor page.</p>
