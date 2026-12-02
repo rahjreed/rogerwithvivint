@@ -53,10 +53,10 @@ export default function TruckLanding({ holiday = false }) {
   }
   return <div className="truck-page">
     <a className="skip-link" href="#truck-main" onClick={event => { event.preventDefault(); main.current?.focus(); }}>Skip to content</a>
-    <header className="truck-header"><div className="truck-width truck-header-inner"><a className="truck-brand" href="/#home" aria-label="Roger with Vivint customer hub"><VivintLogo className="w-24 h-7 text-white" /><span>ROGER REED<small>SMART HOME EXPERT</small></span></a><nav aria-label={holiday ? "Holiday page navigation" : "Truck page navigation"}><a href="#truck-meet">Meet Roger</a><a href="#truck-options">Your options</a></nav><a className="truck-call" href={`tel:${PHONE_NUMBER}`} aria-label={`Call Roger at ${PHONE_NUMBER}`}><Phone size={17} /><span>{PHONE_NUMBER}</span></a></div></header>
+    <header className="truck-header"><div className="truck-width truck-header-inner"><a className="truck-brand" href="/#home" aria-label="Roger Reed customer hub"><VivintLogo className="w-24 h-7 text-white" /><span>ROGER REED<small>SMART HOME EXPERT</small></span></a><nav aria-label={holiday ? "Holiday page navigation" : "Truck page navigation"}><a href="#truck-meet">Meet Roger</a><a href="#truck-options">Your options</a></nav><a className="truck-call" href={`tel:${PHONE_NUMBER}`} aria-label={`Call Roger at ${PHONE_NUMBER}`}><Phone size={17} /><span>{PHONE_NUMBER}</span></a></div></header>
     <main id="truck-main" tabIndex={-1} ref={main}>
       {holiday ? <section className="holiday-invitation truck-width" aria-labelledby="holiday-heading">
-        <div className="holiday-award-heading"><span className="holiday-award-icon"><Sparkles size={28} /></span><span className="truck-eyebrow">A SPECIAL HOLIDAY INVITATION FROM ROGER WITH VIVINT</span>
+        <div className="holiday-award-heading"><span className="holiday-award-icon"><Sparkles size={28} /></span><span className="truck-eyebrow">A SPECIAL HOLIDAY INVITATION FROM ROGER REED</span>
           <h1 id="holiday-heading">Congratulations!<br /><span>You've Been Nominated.</span></h1>
           <p>Roger Reed has invited you to explore an exclusive-looking holiday opportunity to try professional home monitoring at a special introductory rate. This is a personal invitation to ask about eligibility, not a prize drawing or a guaranteed award.</p>
         </div>
