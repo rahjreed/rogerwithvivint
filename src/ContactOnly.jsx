@@ -41,7 +41,7 @@ export default function ContactOnly(){
     <div className="contact-tools-grid">
      <a className="contact-tool" href="#review"><span className="contact-tool-icon"><Star size={25}/></span><strong>Nextdoor Reviews</strong><p>See real customer recommendations and visit Roger's Nextdoor page.</p><span className="contact-tool-cta">VIEW REVIEWS <ArrowUpRight size={16}/></span></a>
      <a className="contact-tool" href="#refer"><span className="contact-tool-icon"><Users size={25}/></span><strong>Refer a Friend</strong><p>Make a personal introduction using the existing customer referral tools.</p><span className="contact-tool-cta">OPEN REFERRALS <ArrowUpRight size={16}/></span></a>
-     <a className="contact-tool" href="#marketing"><span className="contact-tool-icon"><BookOpen size={25}/></span><strong>Customer Learning Login</strong><p>Access the customer-only guides for sharing your experience responsibly.</p><span className="contact-tool-cta">CUSTOMER LOGIN <ArrowUpRight size={16}/></span></a>
+     <a className="contact-tool" href="#marketing"><span className="contact-tool-icon"><BookOpen size={25}/></span><strong>Free Customer Learning Guides</strong><p>Read helpful sharing and referral guides immediately. No name, account, or password required.</p><span className="contact-tool-cta">VIEW FREE GUIDES <ArrowUpRight size={16}/></span></a>
     </div>
    </section>
    <section className="contact-support" aria-labelledby="contact-support-heading">
