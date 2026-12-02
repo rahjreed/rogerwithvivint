@@ -37,19 +37,7 @@ return <>
                 </p>
               </div>
 
-              {/* Daycare News Video — temporarily hidden on customer hub */}
-              {showDaycareVideo && <div className="space-y-2 pt-1">
-                <span className="text-[11px] font-bold uppercase text-slate-500 tracking-wider block">Indiana News Archive Footage</span>
-                <div className="rounded-xl overflow-hidden shadow-lg aspect-video border border-slate-300 bg-black">
-                  <iframe loading="lazy"
-                    src="https://player.mediadelivery.net/embed/587199/414c828d-71ce-4777-879d-780f97f3b880?autoplay=false&loop=false&muted=false&preload=none"
-                    className="w-full h-full border-none"
-                    allow="fullscreen"
-                    title="Roger Daycare Heroics News Feature"
-                  />
-                </div>
-              </div>}
-
+              {/* Archived video withheld pending privacy/content review. */}
               <div className="pt-2">
                 <button
                   onClick={() => onContact("Consultation with Roger Reed")}
