@@ -1,15 +1,9 @@
-import React, { lazy, Suspense } from 'react';
-import { isTruckPath } from './truck.js';
-import { isHolidayPath } from './holiday.js';
-import PwaStatus from './PwaStatus.jsx';
+import React from 'react';
+import ContactOnly from './ContactOnly.jsx';
 
-const Hub = lazy(() => import('./Hub.jsx'));
-const TruckLanding = lazy(() => import('./TruckLanding.jsx'));
-const TikTokPromo = lazy(() => import('./TikTokPromo.jsx'));
-const CostaRica = lazy(() => import('./CostaRica.jsx'));
-
-export default function App() {
-  return <><PwaStatus /><Suspense fallback={<p role="status" style={{ padding: 24 }}>Loading Roger With Vivint…</p>}>
-    {/^\/tiktok(?:\/index\.html|\/)?$/.test(window.location.pathname) ? <TikTokPromo /> : /^\/costa-rica\/?$/.test(window.location.pathname) ? <CostaRica /> : isHolidayPath(window.location.pathname) ? <TruckLanding holiday /> : isTruckPath(window.location.pathname) ? <TruckLanding /> : <Hub />}
-  </Suspense></>;
+// Contact-only mode is deliberate: all prior marketing, referral, event, and
+// campaign routes show the same neutral contact page. The old components remain
+// in source control for a future approved restoration.
+export default function App(){
+ return <ContactOnly />;
 }
