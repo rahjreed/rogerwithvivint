@@ -1,10 +1,11 @@
 import React from 'react';
 import ProductGallery from './ProductGallery.jsx';
+import { SHOW_MARKETING_VIDEOS } from './site-visibility.js';
 
 export default function ExploreVivint({ setSelectedProduct }) {
 return <>
         {/* Main Hero Video Player */}
-        <div className="relative rounded-2xl overflow-hidden border border-white/15 shadow-2xl bg-[#0D111A] aspect-video max-w-3xl mx-auto group">
+        {SHOW_MARKETING_VIDEOS && <div className="relative rounded-2xl overflow-hidden border border-white/15 shadow-2xl bg-[#0D111A] aspect-video max-w-3xl mx-auto group">
           <iframe loading="lazy"
             src="https://player.mediadelivery.net/embed/587199/86db6eb7-5583-4bd9-a701-1fa49be85227?autoplay=false&loop=false&muted=false&preload=none"
             className="w-full h-full object-cover border-none"
@@ -12,10 +13,10 @@ return <>
             allowFullScreen={true}
             title="Meet Roger: Smart Home Overview"
           />
-        </div>
+        </div>}
 
       {/* --- VIDEO FEATURETTE: PROACTIVE DEFENSE --- */}
-      <section className="py-20 px-6 bg-[#05080E] border-b border-slate-800">
+      {SHOW_MARKETING_VIDEOS && <section className="py-20 px-6 bg-[#05080E] border-b border-slate-800">
         <div className="max-w-4xl mx-auto text-center mb-10">
           <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#00D2B4]">SYSTEM OVERVIEW</span>
           <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">See Vivint Proactive Defense in Action</h2>
@@ -32,7 +33,7 @@ return <>
             title="Vivint Proactive Security Overview Video"
           />
         </div>
-      </section>
+      </section>}
 
       <section className="content-width section-padding" aria-labelledby="prospect-offers-heading">
         <div className="section-intro">
