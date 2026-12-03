@@ -16,7 +16,7 @@ return <>
 
               <div className="bg-white border border-slate-200 p-4 rounded-xl text-center shadow-sm">
                 <div className="text-sm font-bold text-slate-900">3,000+ Systems Installed</div>
-                <div className="text-xs text-slate-500 mt-0.5">Certified Vivint Smart Home Expert</div>
+                <div className="text-xs text-slate-500 mt-0.5">Smart Security Expert</div>
               </div>
 
               {/* Social account links intentionally withheld pending approved renaming. */}
@@ -28,7 +28,7 @@ return <>
                 <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Roger Reed</h2>
               </div>
 
-              <p className="text-slate-600 text-sm leading-relaxed font-normal">As a Smart Home Expert, I help homeowners plan and install a system that fits their home. With 3,000+ systems installed, I bring hands-on experience to every introduction. For account, technical support, or billing needs, Vivint’s official support team is ready to help.</p>
+              <p className="text-slate-600 text-sm leading-relaxed font-normal">As a Smart Security Expert, I help homeowners plan and install a system that fits their home. With 3,000+ systems installed, I bring hands-on experience to every introduction. For account, technical support, or billing needs, Vivint’s official support team is ready to help.</p>
 
               <div className="bg-white border border-slate-200 p-[1.125rem] rounded-xl space-y-2 shadow-sm">
                 <h4 className="font-bold text-slate-900 text-xs uppercase tracking-wide">Documented Community Bravery</h4>

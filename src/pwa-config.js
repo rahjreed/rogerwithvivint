@@ -1,6 +1,6 @@
 export const appManifest = {
   id: '/',
-  name: 'Roger Reed | Smart Home Expert',
+  name: 'Roger Reed | Smart Security Expert',
   short_name: 'Roger',
   description: 'Your personal connection to Roger Reed: referrals, smart home guidance, and customer resources.',
   lang: 'en-US',

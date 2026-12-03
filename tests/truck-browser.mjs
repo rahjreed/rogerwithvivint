@@ -52,7 +52,7 @@ try {
   for (const link of await page.locator('a[href^="sms:"]').all()) assert.equal(await link.getAttribute('href'), TRUCK_SMS_URL);
   await page.getByRole('link', { name: 'ASK ROGER ABOUT MY SPECIAL OPTIONS', exact: true }).click();
   assertTruckSms((await page.evaluate(() => window.protocolRequests)).at(-1));
-  await page.getByRole('link', { name: 'MEET YOUR SMART HOME EXPERT', exact: true }).click();
+  await page.getByRole('link', { name: 'MEET YOUR SMART SECURITY EXPERT', exact: true }).click();
   assert.equal(new URL(page.url()).hash, '#truck-meet');
   await page.getByRole('button', { name: 'TEXT ROGER REED DIRECTLY' }).click();
   assertTruckSms((await page.evaluate(() => window.protocolRequests)).at(-1));
