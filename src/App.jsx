@@ -1,6 +1,12 @@
-import React, {lazy,Suspense} from 'react';
-import {isTruckPath} from './truck.js';
-import PwaStatus from './PwaStatus.jsx';
-const Hub=lazy(()=>import('./Hub.jsx'));
-const TruckLanding=lazy(()=>import('./TruckLanding.jsx'));
-export default function App(){return <><PwaStatus/><Suspense fallback={<p role="status" style={{padding:24}}>Loading Roger Reed's customer resources…</p>}>{isTruckPath(window.location.pathname)?<TruckLanding/>:<Hub/>}</Suspense></>;}
+import React from 'react';
+
+// Previous customer site moved to a separately maintained project.
+// Retire all public routes here; do not redirect the employer-branded domain.
+export default function App(){
+ return <main style={{minHeight:'100vh',display:'grid',placeItems:'center',padding:'32px',background:'#0b0d10',color:'#f5f5f5',fontFamily:'system-ui,sans-serif'}}>
+  <div style={{maxWidth:'460px',textAlign:'center'}}>
+   <h1 style={{fontSize:'30px',lineHeight:1.2,marginBottom:18}}>This site is no longer available.</h1>
+   <p style={{fontSize:'16px',lineHeight:1.7,color:'#cbd0d5'}}>The previous website has been retired.</p>
+  </div>
+ </main>;
+}
