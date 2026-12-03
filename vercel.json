@@ -7,44 +7,14 @@
         "Cache-Control": "no-cache, no-store, must-revalidate",
         "Service-Worker-Allowed": "/"
       },
-      "continue": true
+      "dest": "/sw.js"
     },
     {
-      "src": "/manifest\\.webmanifest",
+      "src": "/.*",
       "headers": {
-        "Cache-Control": "no-cache",
-        "Content-Type": "application/manifest+json"
+        "Cache-Control": "no-store, max-age=0",
+        "X-Robots-Tag": "noindex, follow"
       },
-      "continue": true
-    },
-    {
-      "src": "/(?:index\\.html|tiktok(?:/index\\.html|/)?|costa-rica(?:/index\\.html|\\.html|/)?|holiday(?:/index\\.html|\\.html|/)?|truck(?:/index\\.html|\\.html|/)?)?",
-      "headers": {
-        "Cache-Control": "no-store"
-      },
-      "continue": true
-    },
-    {
-      "handle": "filesystem"
-    },
-    {
-      "src": "/truck/?",
-      "dest": "/truck/index.html"
-    },
-    {
-      "src": "/holiday/?",
-      "dest": "/holiday/index.html"
-    },
-    {
-      "src": "/costa-rica/?",
-      "dest": "/costa-rica/index.html"
-    },
-    {
-      "src": "/tiktok/?",
-      "dest": "/tiktok/index.html"
-    },
-    {
-      "src": "/[^.]*",
       "dest": "/index.html"
     }
   ]
